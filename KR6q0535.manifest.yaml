@@ -21,7 +21,7 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0535_000.yaml, hash: 'sha256:8282c32dbd891fdfffb3a0637c3d8a2e3b639c194003b6afcaf4ce5c9e6f54cd'}
+  - {seq: 0, filename: KR6q0535_000.yaml, hash: 'sha256:d80d47ff93a024b67730207788731e37bd2c9326828f76ea74a60d0c3ef4db1a'}
   - {seq: 1, filename: KR6q0535_001.yaml, hash: 'sha256:6ff47fba281395bee5cc3617dfb010c581487d97448e66015d6d235b3ac22f4c'}
   - {seq: 2, filename: KR6q0535_002.yaml, hash: 'sha256:127e8583f3905d9ef1073f0c568c4d8fe0b6f5d1e45cf38b05361f2ed07ca5e0'}
   - {seq: 3, filename: KR6q0535_003.yaml, hash: 'sha256:90078cf9bd1c7d4cab5d17fa997d80f0ab2a9ee7a2cccfb6d3956da69dc38d33'}
@@ -29,7 +29,7 @@ assets:
   - {seq: 5, filename: KR6q0535_005.yaml, hash: 'sha256:e9972865e1441ecfd27fe5ea9a60490f64a8ad084d331177a84f99fc75d5007e'}
   - {seq: 6, filename: KR6q0535_006.yaml, hash: 'sha256:35bfe0163bb59a63a598126e74371de3aba8da32b54f6be4540361a436de3d7a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0535_000.markers.yaml, hash: 'sha256:05c13289c920d9d6a1d49b334c42876694bc084e258bf2ffbff3c3a1291687b1'}
+  - {seq: 0, role: markers, filename: assets/KR6q0535_000.markers.yaml, hash: 'sha256:eb19fb525e94cd0e710929065fd27edea053150851bd58a14b03608d03417a9b'}
   - {seq: 1, role: markers, filename: assets/KR6q0535_001.markers.yaml, hash: 'sha256:280bf70ef67da559a9f772f9f18b02394da3d3d379d938c173fca5643ad5c9f2'}
   - {seq: 2, role: markers, filename: assets/KR6q0535_002.markers.yaml, hash: 'sha256:72775f18488137d736f6e8dc047bfe99dde506b754047b5767a597223d38537f'}
   - {seq: 3, role: markers, filename: assets/KR6q0535_003.markers.yaml, hash: 'sha256:3a195d181fb0037d9ef3856a841392803b0e0d954a6c5336dc9a6aa2b2418211'}
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0535_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0535_J_000-mulu-2
     span:
-    - front
+    - body
     - 9
     - 9
   label: 目次
@@ -61,7 +61,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0535_J_000-mulu-3
     span:
-    - front
+    - body
     - 65
     - 65
   label: 請啟
@@ -71,7 +71,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0535_J_000-mulu-4
     span:
-    - front
+    - body
     - 65
     - 65
   label: 住山東臨清州大悲禪寺鄉紳諸山請啟
@@ -81,7 +81,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0535_J_000-mulu-5
     span:
-    - front
+    - body
     - 420
     - 420
   label: 住浙江嘉興府三塔禪寺紳衿請啟
@@ -91,7 +91,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0535_J_000-mulu-6
     span:
-    - front
+    - body
     - 846
     - 846
   label: 景德法姪請啟
@@ -101,7 +101,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0535_J_000-mulu-7
     span:
-    - front
+    - body
     - 1109
     - 1109
   label: 傳
@@ -1467,7 +1467,7 @@ table_of_contents:
   label: 佛事
   type: mulu
   level: 1
-hash: sha256:b2017f674687d94490c5863ae5072ce42da7e5a74d25338091544794bc805439
+hash: sha256:7dce32b90ffa155c85ce16cf7fbf50cf045f88c6eec6c831240617310de85a53
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
